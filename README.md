@@ -2,6 +2,8 @@
 
 Official update channel for **IssamSync**, a panel for Adobe Premiere Pro that syncs multi-camera video with audio from separate recorders (weddings and events). Analysis runs locally on the editor's computer; no media is ever uploaded.
 
+![IssamSync panel (illustration with sample data)](IssamSync-preview.svg)
+
 ## What is in this repository
 
 Only two things are published here, in each Release:
